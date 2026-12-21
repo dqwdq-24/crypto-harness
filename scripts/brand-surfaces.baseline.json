@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "files": {
+    "apps/cli/package.json": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 1
+      }
+    ],
+    "apps/desktop/package.json": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 1
+      }
+    ],
+    "docs/user/develop/basic/publish.md": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 4
+      }
+    ],
+    "docs/user/develop/basic/publish.zh.md": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 3
+      }
+    ],
+    "docs/user/guide/computer-use-mcp.md": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 1
+      }
+    ],
+    "docs/user/guide/computer-use-mcp.zh.md": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 1
+      }
+    ],
+    "docs/user/guide/computer-use.md": [
+      {
+        "rule": "legacy-dsh-label",
+        "fingerprint": "9e287397c7c63495718dfd07187c36dbc379603666b418f2e967e8a849878b02",
+        "count": 6
+      }
+    ],
+    "docs/user/guide/computer-use.zh.md": [
+      {
+        "rule": "legacy-dsh-label",
+        "fingerprint": "9e287397c7c63495718dfd07187c36dbc379603666b418f2e967e8a849878b02",
+        "count": 6
+      }
+    ],
+    "docs/user/guide/desktop-uninstall-cleanup.md": [
+      {
+        "rule": "deepseek-harness",
+        "fingerprint": "bcbfac67869c83dc88746ea94b56d21a6f9270fedd7cdd2729a9a0f911d0b817",
+        "count": 1
+      },
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 1
+      },
+      {
+        "rule": "legacy-cli-path",
+        "fingerprint": "c19ef9dfa4c3bfd7afe4cc2292431af8678d084d106508bb8ebeb3930d272d3d",
+        "count": 1
+      },
+      {
+        "rule": "legacy-cli-path",
+        "fingerprint": "e85d63ec7e9558d5d0a8cf89abc6dd74d6411ce9c5073adf7b87236ab18bb393",
+        "count": 1
+      }
+    ],
+    "docs/user/guide/desktop-uninstall-cleanup.zh.md": [
+      {
+        "rule": "deepseek-harness",
+        "fingerprint": "bcbfac67869c83dc88746ea94b56d21a6f9270fedd7cdd2729a9a0f911d0b817",
+        "count": 1
+      },
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 1
+      },
+      {
+        "rule": "legacy-cli-path",
+        "fingerprint": "c19ef9dfa4c3bfd7afe4cc2292431af8678d084d106508bb8ebeb3930d272d3d",
+        "count": 1
+      },
+      {
+        "rule": "legacy-cli-path",
+        "fingerprint": "e85d63ec7e9558d5d0a8cf89abc6dd74d6411ce9c5073adf7b87236ab18bb393",
+        "count": 1
+      }
+    ],
+    "docs/user/guide/plugin-market.md": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 1
+      }
+    ],
+    "docs/user/guide/plugin-market.zh.md": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 1
+      }
+    ],
+    "docs/user/guide/python-sdk.md": [
+      {
+        "rule": "deepseek",
+        "fingerprint": "5b0c05c99a634457dcd70d1c4da1b00b1c8d9a3aa8005dffd0ad2bc2267c39e7",
+        "count": 4
+      },
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 10
+      },
+      {
+        "rule": "legacy-cli-path",
+        "fingerprint": "e85d63ec7e9558d5d0a8cf89abc6dd74d6411ce9c5073adf7b87236ab18bb393",
+        "count": 1
+      },
+      {
+        "rule": "legacy-env-display",
+        "fingerprint": "8cc9e97dbe6cc625e5295c5544593339263439833dc02a3e765565ed3d22d3a3",
+        "count": 2
+      }
+    ],
+    "docs/user/guide/python-sdk.zh.md": [
+      {
+        "rule": "deepseek",
+        "fingerprint": "5b0c05c99a634457dcd70d1c4da1b00b1c8d9a3aa8005dffd0ad2bc2267c39e7",
+        "count": 4
+      },
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 10
+      },
+      {
+        "rule": "legacy-cli-path",
+        "fingerprint": "e85d63ec7e9558d5d0a8cf89abc6dd74d6411ce9c5073adf7b87236ab18bb393",
+        "count": 1
+      },
+      {
+        "rule": "legacy-env-display",
+        "fingerprint": "8cc9e97dbe6cc625e5295c5544593339263439833dc02a3e765565ed3d22d3a3",
+        "count": 2
+      }
+    ],
+    "packages/bundle/base/README.md": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 1
+      }
+    ],
+    "packages/bundle/base/README.zh.md": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 1
+      }
+    ],
+    "packages/computer-use/app-cast/README.md": [
+      {
+        "rule": "legacy-dsh-label",
+        "fingerprint": "9e287397c7c63495718dfd07187c36dbc379603666b418f2e967e8a849878b02",
+        "count": 1
+      }
+    ],
+    "packages/computer-use/app-cast/README.zh.md": [
+      {
+        "rule": "legacy-dsh-label",
+        "fingerprint": "9e287397c7c63495718dfd07187c36dbc379603666b418f2e967e8a849878b02",
+        "count": 1
+      }
+    ],
+    "packages/computer-use/cua-macos/README.md": [
+      {
+        "rule": "legacy-dsh-label",
+        "fingerprint": "9e287397c7c63495718dfd07187c36dbc379603666b418f2e967e8a849878b02",
+        "count": 4
+      }
+    ],
+    "packages/computer-use/cua-macos/README.zh.md": [
+      {
+        "rule": "legacy-dsh-label",
+        "fingerprint": "9e287397c7c63495718dfd07187c36dbc379603666b418f2e967e8a849878b02",
+        "count": 4
+      }
+    ],
+    "packages/computer-use/cua-mcp/README.md": [
+      {
+        "rule": "legacy-dsh-label",
+        "fingerprint": "9e287397c7c63495718dfd07187c36dbc379603666b418f2e967e8a849878b02",
+        "count": 2
+      }
+    ],
+    "packages/computer-use/cua-mcp/README.zh.md": [
+      {
+        "rule": "legacy-dsh-label",
+        "fingerprint": "9e287397c7c63495718dfd07187c36dbc379603666b418f2e967e8a849878b02",
+        "count": 2
+      }
+    ],
+    "packages/util/package-manifest/README.md": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 3
+      }
+    ],
+    "packages/util/package-manifest/README.zh.md": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 3
+      }
+    ],
+    "README.md": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 1
+      },
+      {
+        "rule": "legacy-cli-path",
+        "fingerprint": "e85d63ec7e9558d5d0a8cf89abc6dd74d6411ce9c5073adf7b87236ab18bb393",
+        "count": 1
+      }
+    ],
+    "README.zh.md": [
+      {
+        "rule": "legacy-cli-command",
+        "fingerprint": "6f46cd5532539eb62c7e50274d6f320dda160a3c6e9fd2c13a0502e800ffa7dd",
+        "count": 1
+      },
+      {
+        "rule": "legacy-cli-path",
+        "fingerprint": "e85d63ec7e9558d5d0a8cf89abc6dd74d6411ce9c5073adf7b87236ab18bb393",
+        "count": 1
+      }
+    ]
+  }
+}

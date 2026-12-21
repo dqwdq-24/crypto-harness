@@ -1,0 +1,4 @@
+- id: skill-cryptanalysis
+  disabled: true
+- id: tool-cryptanalysis-local
+  disabled: true

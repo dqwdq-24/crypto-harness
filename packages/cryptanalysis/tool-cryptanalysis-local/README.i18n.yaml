@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/cryptanalysis/tool-cryptanalysis-local/README.md
+/:
+  en: 06073fc838d8ad3c
+  zh: 5b013c368b81360e
+/deepseek-ai-dsh-tool-cryptanalysis-local:
+  en: dc3975b9f7c0b5e1
+  zh: bf0ff94cf085ff31
+/deepseek-ai-dsh-tool-cryptanalysis-local/summary:
+  en: eebe819117e8d2a6
+  zh: 72dcd528ac1bf07b
+/deepseek-ai-dsh-tool-cryptanalysis-local/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 9ae9a7a02ff074b4
+/deepseek-ai-dsh-tool-cryptanalysis-local/use-this-package:
+  en: dcc71c969bc05e2b
+  zh: 3f92599a49e6bddd
+/deepseek-ai-dsh-tool-cryptanalysis-local/understand-the-implementation:
+  en: 09cc41c5835f16c4
+  zh: 74a59d5dddf42385
+/deepseek-ai-dsh-tool-cryptanalysis-local/further-exploration:
+  en: da515037f12ae3bd
+  zh: f34bc279bada02d7
+/deepseek-ai-dsh-tool-cryptanalysis-local/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-tool-cryptanalysis-local/model-experience/tool-declaration:
+  en: 5ae2356d17bdfb07
+  zh: 3db1377eb0f3c532
+/deepseek-ai-dsh-tool-cryptanalysis-local/model-experience/tool-declaration/what-the-model-sees:
+  en: 5cb50b199a1fa5b8
+  zh: bd9d6bc3fa090e8b
+/deepseek-ai-dsh-tool-cryptanalysis-local/model-experience/tool-declaration/token-effect:
+  en: d9b60b9db08884d0
+  zh: f1bf821be7c51726
+/deepseek-ai-dsh-tool-cryptanalysis-local/model-experience/tool-declaration/kv-cache-effect:
+  en: 9b088ad836573d97
+  zh: adeb3412f31434ff
+/deepseek-ai-dsh-tool-cryptanalysis-local/model-experience/tool-results:
+  en: beaabb79f229692a
+  zh: 8573891441963be4
+/deepseek-ai-dsh-tool-cryptanalysis-local/model-experience/tool-results/what-the-model-sees:
+  en: 170d139cb322fc60
+  zh: dd4b97674ee2e745
+/deepseek-ai-dsh-tool-cryptanalysis-local/model-experience/tool-results/token-effect:
+  en: ab842a488894a4a0
+  zh: 9234a34e9525b51c
+/deepseek-ai-dsh-tool-cryptanalysis-local/model-experience/tool-results/kv-cache-effect:
+  en: 199d59b3782c9c28
+  zh: d7f2c28f4cf17f30
+/deepseek-ai-dsh-tool-cryptanalysis-local/known-limitations-and-deferred-work:
+  en: 5d181778560fcdb0
+  zh: bffec59901a934e2
+/deepseek-ai-dsh-tool-cryptanalysis-local/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

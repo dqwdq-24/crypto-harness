@@ -1,0 +1,10 @@
+# Default Web cryptanalysis layer. The skill provider scans replaceable package
+# assets. The local command adapter stays disabled until a deployment supplies
+# real tool definitions and enables this row in a later patch.
+- insert:
+    - id: skill-cryptanalysis
+      name: '@deepseek-ai/dsh-skill-cryptanalysis'
+
+    - id: tool-cryptanalysis-local
+      name: '@deepseek-ai/dsh-tool-cryptanalysis-local'
+      disabled: true

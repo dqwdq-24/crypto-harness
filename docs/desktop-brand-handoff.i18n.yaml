@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for desktop-brand-handoff.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/desktop-brand-handoff.md
+/desktop-brand-handoff:
+  en: afeb21d1a052a963
+  zh: 61135323543a910e
+/desktop-brand-handoff/scope:
+  en: c53ae9a2a141828f
+  zh: 49dc7afd5332b93b
+/desktop-brand-handoff/shared-brand-constants:
+  en: f4ead23189be7185
+  zh: d48cc41f7b309474
+/desktop-brand-handoff/brand-assets:
+  en: f6e3856d50d2ba29
+  zh: 91df6ec16d753495
+/desktop-brand-handoff/shared-web-ui-changes-already-available-to-desktop:
+  en: 12b28e3eefa55b0e
+  zh: e71aaf1c973eb016
+/desktop-brand-handoff/desktop-owned-work-still-required:
+  en: 6b9e83725415ac97
+  zh: f95ee4da2edbfb26
+/desktop-brand-handoff/cli-compatibility:
+  en: dce207df5260383d
+  zh: ac26dc13cfbb61c2
+/desktop-brand-handoff/caveats:
+  en: 7d0da28d416fa874
+  zh: 43474c1b85b25727

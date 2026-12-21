@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/llm/llm-crypto-platform/README.md
+/:
+  en: 85abd8ba05c78a83
+  zh: 6d00f2806fc403ef
+/deepseek-ai-dsh-llm-crypto-platform:
+  en: ff50575b4ac932eb
+  zh: 6a96373ae9565931
+/deepseek-ai-dsh-llm-crypto-platform/summary:
+  en: d3e9934512b6290a
+  zh: 768eac262d707021
+/deepseek-ai-dsh-llm-crypto-platform/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 3a2f21ff0dc3420d
+/deepseek-ai-dsh-llm-crypto-platform/use-this-package:
+  en: 227cecd199a81861
+  zh: ba79f48cba89a4ca
+/deepseek-ai-dsh-llm-crypto-platform/use-this-package/when-to-choose-it:
+  en: 14fed044af9bfe6c
+  zh: 10ef02730c9a4b93
+/deepseek-ai-dsh-llm-crypto-platform/use-this-package/minimal-configuration:
+  en: 2b4317c34e3eb2f1
+  zh: 7197e6ad8b612949
+/deepseek-ai-dsh-llm-crypto-platform/understand-the-implementation:
+  en: 1e469a769b75eb79
+  zh: 2e306fec4fd5cf87
+/deepseek-ai-dsh-llm-crypto-platform/understand-the-implementation/source-map:
+  en: 535825934e652eaf
+  zh: b71bcb002780f9bd
+/deepseek-ai-dsh-llm-crypto-platform/further-exploration:
+  en: 26cc51ef9a6e1a82
+  zh: a1b39e0853dc02a0
+/deepseek-ai-dsh-llm-crypto-platform/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-llm-crypto-platform/model-experience/platform-authenticated-model-requests:
+  en: 10d3a3bbb8f3dd2d
+  zh: dba4ffbe2ce2d304
+/deepseek-ai-dsh-llm-crypto-platform/model-experience/platform-authenticated-model-requests/what-the-model-sees:
+  en: 9a92c70f9d37b25f
+  zh: 4974a50780932ce2
+/deepseek-ai-dsh-llm-crypto-platform/model-experience/platform-authenticated-model-requests/token-effect:
+  en: 96ce3099624b9917
+  zh: 59e4e9890156bac5
+/deepseek-ai-dsh-llm-crypto-platform/model-experience/platform-authenticated-model-requests/kv-cache-effect:
+  en: 35b011e969a1cd35
+  zh: 7d08bbd0a70350e7
+/deepseek-ai-dsh-llm-crypto-platform/known-limitations-and-deferred-work:
+  en: 135783e9fbf00ba0
+  zh: 81daad12d7baff46
+/deepseek-ai-dsh-llm-crypto-platform/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

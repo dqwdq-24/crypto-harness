@@ -1,0 +1,15 @@
+services:
+  assessment:
+    build:
+      context: .
+      args:
+        BASE_IMAGE: ${SYMMETRIC_BASE_IMAGE:?Set SYMMETRIC_BASE_IMAGE to a digest-pinned Linux image}
+    network_mode: none
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    volumes:
+      - ${SYMMETRIC_CASE_DIR:?Set SYMMETRIC_CASE_DIR}:/case:rw
+      - ${SYMMETRIC_SOURCE_DIR:?Set SYMMETRIC_SOURCE_DIR}:/input:ro
+    working_dir: /case
+    command: ["bash", "-lc", "python3 --version && openssl version && uname -a"]

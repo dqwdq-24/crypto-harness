@@ -1,0 +1,5 @@
+isabelle Example.
+
+lemma smoke: 1+1=2.
+  simp!.
+qed.

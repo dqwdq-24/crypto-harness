@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for desktop-uninstall-cleanup.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/user/guide/desktop-uninstall-cleanup.md
+/uninstall-the-desktop-app:
+  en: 2794f405337dde29
+  zh: 97450ca5653a0ac6
+/uninstall-the-desktop-app/1-uninstall-the-app:
+  en: eeab5948e869f095
+  zh: 3f8743f1a4efa675
+/uninstall-the-desktop-app/2-clean-up-local-data:
+  en: bfc32ba7843f1275
+  zh: 7a3649c12a7bb580
+/uninstall-the-desktop-app/3-verify-cleanup:
+  en: 396bdba7cd24b278
+  zh: 2488dc9721081aee

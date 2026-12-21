@@ -1,0 +1,3 @@
+interface:
+  display_name: Attice Lattice Cryptography Security Assessment
+  short_description: Lattice PQC assessment using preverified tools, source-specific verification, forgery testing, concrete strength estimates, and auditable evidence

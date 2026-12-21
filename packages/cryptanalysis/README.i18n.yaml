@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/cryptanalysis/README.md
+/:
+  en: 42435a556a388ce6
+  zh: 3c10add67aff8c55
+/cryptanalysis-cryptanalysis-capability-plugins:
+  en: d79d463933f4a1fa
+  zh: e3c89b5f4e7616fc
+/cryptanalysis-cryptanalysis-capability-plugins/summary:
+  en: 82ee4f5a73574ef3
+  zh: ba016ae345e2bfb8
+/cryptanalysis-cryptanalysis-capability-plugins/table-of-contents:
+  en: 1eb35b015a6c423f
+  zh: 8a8265618cd3762f
+/cryptanalysis-cryptanalysis-capability-plugins/packages:
+  en: 31c95846e3ab65e0
+  zh: eaedb44090bca60d
+/cryptanalysis-cryptanalysis-capability-plugins/related-documentation:
+  en: 198f73d461902e93
+  zh: b2d5a9d418e63817
+/cryptanalysis-cryptanalysis-capability-plugins/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

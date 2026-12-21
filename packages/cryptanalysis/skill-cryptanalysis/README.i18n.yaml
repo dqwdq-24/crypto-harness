@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/cryptanalysis/skill-cryptanalysis/README.md
+/:
+  en: e9fad28cca43df84
+  zh: fbcace591b1a5afe
+/deepseek-ai-dsh-skill-cryptanalysis:
+  en: 7cf7ad3f8c660636
+  zh: d1e4b2c5099823c2
+/deepseek-ai-dsh-skill-cryptanalysis/summary:
+  en: 516cccc41f5de115
+  zh: 5c6ee78174ffd488
+/deepseek-ai-dsh-skill-cryptanalysis/table-of-contents:
+  en: 6bb508c841a94b6d
+  zh: e42adf20cfa23de4
+/deepseek-ai-dsh-skill-cryptanalysis/use-this-package:
+  en: 45d20a97c46bd286
+  zh: 5a091301f8f97bc7
+/deepseek-ai-dsh-skill-cryptanalysis/bundled-skills:
+  en: a9966ad58458f27b
+  zh: b4d8da04fc657850
+/deepseek-ai-dsh-skill-cryptanalysis/understand-the-implementation:
+  en: cca3419397653001
+  zh: 494de4d6b3656fad
+/deepseek-ai-dsh-skill-cryptanalysis/further-exploration:
+  en: 4b4c3df85a19945d
+  zh: 4e04f8adf03ced41
+/deepseek-ai-dsh-skill-cryptanalysis/model-experience:
+  en: b65085bdd2e2af13
+  zh: e422aeb103034410
+/deepseek-ai-dsh-skill-cryptanalysis/model-experience/kv-cache-effect:
+  en: f6e9fbe1d13232b2
+  zh: 5eeace225897ef48
+/deepseek-ai-dsh-skill-cryptanalysis/known-limitations-and-deferred-work:
+  en: 4c87fdf54bb04c43
+  zh: c55c923ca0d48bce
+/deepseek-ai-dsh-skill-cryptanalysis/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

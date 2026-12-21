@@ -1,0 +1,59 @@
+# Opt-in PQAgent container tooling. Apply after the default Web bundles so the
+# row id from cordis.patch.yml is present.
+- id: tool-cryptanalysis-local
+  disabled: false
+  config:
+    tools:
+      - name: pqagent_doctor
+        description: Check whether the cryptographic analysis toolchain and assessment skills are available and report missing or broken components.
+        executable: pqagent
+        baseArgs: [doctor]
+        parameters: []
+        timeoutMs: 120000
+        terminationGraceMs: 1000
+        maxOutputBytes: 262144
+        workingDirectory: !!js process.env.PQAGENT_WORKSPACE || '/workspace/results'
+        permissionMode: read-only
+        envAllowlist: []
+
+      - name: pqagent_read_pdf
+        description: Extract text from a PDF for cryptographic analysis, using OCR on pages that need it, and write the extracted text and a page-by-page record.
+        executable: pqagent-read-pdf
+        baseArgs: []
+        parameters:
+          - name: pdf
+            description: Path to the PDF file to extract.
+            type: string
+            required: true
+            binding:
+              kind: positional
+          - name: output
+            description: Path for a new output directory. It must not already exist.
+            type: string
+            required: true
+            binding:
+              kind: positional
+          - name: ocr
+            description: "OCR mode: auto extracts embedded text first and uses OCR only on pages with little text; always uses OCR on every page; never disables OCR."
+            type: string
+            binding:
+              kind: option
+              flag: --ocr
+          - name: language
+            description: OCR language or language set to use, such as eng or eng+chi_sim.
+            type: string
+            binding:
+              kind: option
+              flag: --language
+          - name: maxPages
+            description: Maximum number of pages to process; defaults to 500.
+            type: integer
+            binding:
+              kind: option
+              flag: --max-pages
+        timeoutMs: 300000
+        terminationGraceMs: 1000
+        maxOutputBytes: 65536
+        workingDirectory: !!js process.env.PQAGENT_WORKSPACE || '/workspace/results'
+        permissionMode: workspace-write
+        envAllowlist: []

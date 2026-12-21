@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "crypto-paper-formal-verifier/verification-manifest-v3",
+  "title": "Cryptographic paper verification manifest",
+  "type": "object",
+  "required": ["schema_version", "analysis_state", "case_name", "source_documents", "reader_summary", "obligations"],
+  "properties": {
+    "schema_version": {"const": 3},
+    "analysis_state": {"enum": ["IN_PROGRESS", "FINAL"]},
+    "case_name": {"type": "string", "minLength": 1},
+    "source_documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "path", "sha256", "role", "acquired_at"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "path": {"type": "string", "minLength": 1},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "role": {"type": "string", "minLength": 1},
+          "acquired_at": {"type": "string", "minLength": 10},
+          "origin": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "reader_summary": {
+      "type": "object",
+      "required": ["overall_verdict", "overall_assessment", "paper_claim_support", "algorithm_spec_verdict", "construction_verdict", "implementation_verdict", "blocking_obligations", "security_levels"],
+      "properties": {
+        "overall_verdict": {"enum": ["SUPPORTED", "PARTIALLY_SUPPORTED", "UNSUPPORTED", "UNKNOWN"]},
+        "overall_assessment": {"type": "string", "minLength": 1},
+        "paper_claim_support": {"enum": ["SUPPORTED", "PARTIALLY_SUPPORTED", "UNSUPPORTED", "UNKNOWN"]},
+        "algorithm_spec_verdict": {"enum": ["NO_DEFECT_ESTABLISHED", "DEFECT_ESTABLISHED", "UNKNOWN"]},
+        "construction_verdict": {"enum": ["NO_BREAK_ESTABLISHED", "BREAK_ESTABLISHED", "UNKNOWN"]},
+        "implementation_verdict": {"enum": ["NOT_ASSESSED", "NO_EXPLOIT_ESTABLISHED", "EXPLOIT_DEMONSTRATED", "UNKNOWN"]},
+        "blocking_obligations": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "security_levels": {"type": "array", "items": {"type": "object"}}
+      },
+      "additionalProperties": false
+    },
+    "obligations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "paper_claim", "formal_target", "finding", "source", "criticality", "tool_id", "status", "assumptions", "formal_files", "logs", "evidence_type", "affected_layer", "issue_class", "exploitability", "impact", "repair"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "paper_claim": {"type": "string", "minLength": 1},
+          "formal_target": {"type": "string", "minLength": 1},
+          "finding": {"type": "string", "minLength": 1},
+          "source": {
+            "type": "object",
+            "required": ["document_ids", "locations"],
+            "properties": {
+              "document_ids": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+              "locations": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+            },
+            "additionalProperties": false
+          },
+          "criticality": {"enum": ["CRITICAL", "SUPPORTING", "INFORMATIONAL"]},
+          "tool_id": {"type": ["string", "null"]},
+          "status": {"enum": ["VERIFIED", "VERIFIED_CONDITIONAL", "FAILED", "UNKNOWN", "UNRUN", "PAPER_GAP", "MODEL_MISMATCH"]},
+          "assumptions": {"type": "array", "items": {"type": "string"}},
+          "formal_files": {"type": "array", "items": {"type": "string"}},
+          "logs": {"type": "array", "items": {"type": "string"}},
+          "evidence_type": {"enum": ["FORMAL_PROOF", "COUNTEREXAMPLE", "SYMBOLIC_TRACE", "EXACT_COMPUTATION", "EXECUTABLE_TEST", "ESTIMATOR", "SOURCE_AUDIT", "MANUAL_ANALYSIS", "NOT_RUN"]},
+          "affected_layer": {"enum": ["PROOF", "ALGORITHM_SPEC", "CONSTRUCTION", "IMPLEMENTATION", "PARAMETERS", "EXTERNAL_THEOREM"]},
+          "issue_class": {"type": "string"},
+          "issue_class_detail": {"type": "string"},
+          "exploitability": {"enum": ["NOT_APPLICABLE", "NOT_ESTABLISHED", "PLAUSIBLE", "DEMONSTRATED"]},
+          "impact": {"type": "string", "minLength": 1},
+          "repair": {"type": "string", "minLength": 1},
+          "run": {"type": "object"},
+          "counterexample_scope": {"type": "object"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

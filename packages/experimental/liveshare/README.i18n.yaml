@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/liveshare/README.md
+/:
+  en: 79095770e34565d5
+  zh: 51d862d1423f0f99
+/deepseek-ai-dsh-experimental-liveshare:
+  en: d922aebfcdd341f4
+  zh: 92b631fd849b6d03
+/deepseek-ai-dsh-experimental-liveshare/summary:
+  en: 513873973e0793d2
+  zh: 2c0aa3dfb37d1227
+/deepseek-ai-dsh-experimental-liveshare/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 405b30feaf48c087
+/deepseek-ai-dsh-experimental-liveshare/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/deepseek-ai-dsh-experimental-liveshare/use-this-package/profile-and-build-requirements:
+  en: 4cb47d89666b53a1
+  zh: 3c03048a64a92507
+/deepseek-ai-dsh-experimental-liveshare/use-this-package/default-visibility-and-enabling:
+  en: 7b70d0932af34092
+  zh: 9885e08a021ee9e9
+/deepseek-ai-dsh-experimental-liveshare/use-this-package/owner-configuration:
+  en: 74f96ea790546d94
+  zh: c166ffa0d739ef31
+/deepseek-ai-dsh-experimental-liveshare/use-this-package/sign-in-and-manage-shares:
+  en: a489236c575b8bf5
+  zh: 3d480efd5226bea3
+/deepseek-ai-dsh-experimental-liveshare/use-this-package/session-tiers:
+  en: 2aa3371cbc89e8fb
+  zh: 5d7fa415799b05e2
+/deepseek-ai-dsh-experimental-liveshare/understand-the-implementation:
+  en: f1cd35127edb2f2d
+  zh: b565ebd91e74fc32
+/deepseek-ai-dsh-experimental-liveshare/further-exploration:
+  en: 9a299dfdf73ef469
+  zh: 90b6c7ba04c2b98b
+/deepseek-ai-dsh-experimental-liveshare/model-experience:
+  en: 3b248c02220df02d
+  zh: 9d752fb049a04e83
+/deepseek-ai-dsh-experimental-liveshare/model-experience/kv-cache-effect:
+  en: 22a9da7d4b23a015
+  zh: 5700901ba5f655c8
+/deepseek-ai-dsh-experimental-liveshare/known-limitations-and-deferred-work:
+  en: 9ddb2a1429c382e5
+  zh: 64dc851b0ca0759d
+/deepseek-ai-dsh-experimental-liveshare/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

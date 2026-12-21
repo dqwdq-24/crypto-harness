@@ -1,0 +1,4 @@
+interface:
+  display_name: "Symmetric Cryptography Security"
+  short_description: "Audit symmetric ciphers and modes with evidence"
+  default_prompt: "Assess this symmetric algorithm or mode with reproducible Docker-backed evidence."

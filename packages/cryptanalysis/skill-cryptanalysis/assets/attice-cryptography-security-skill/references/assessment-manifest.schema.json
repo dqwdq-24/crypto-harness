@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Attice Lattice Cryptography Security Assessment Manifest",
+  "type": "object",
+  "required": ["schema_version", "assessment_state", "algorithm", "sources", "coverage", "quality_gates", "evidence_integrity", "lattice_profile", "tool_execution", "priority_tracks", "findings", "ratings", "conclusion"],
+  "properties": {
+    "schema_version": {"const": 5},
+    "assessment_state": {"enum": ["IN_PROGRESS", "FINAL"]},
+    "assessment_date": {"type": "string"},
+    "algorithm": {"type": "object"},
+    "sources": {"type": "array"},
+    "coverage": {"type": "object"},
+    "quality_gates": {"type": "object"},
+    "evidence_integrity": {"type": "object"},
+    "lattice_profile": {"type": "object"},
+    "tool_execution": {"type": "object"},
+    "priority_tracks": {"type": "object"},
+    "findings": {"type": "object"},
+    "ratings": {"type": "object"},
+    "tool_summary": {"type": "array"},
+    "conclusion": {"type": "object"}
+  },
+  "$defs": {
+    "severity": {"enum": ["Severe", "High", "Medium", "Low"]},
+    "risk_level": {"enum": ["Severe", "High", "Medium", "Low", "PENDING"]},
+    "reproduction_scope": {"enum": ["FULL_PARAMETERS", "REDUCED_INSTANCE", "ESTIMATOR_REPRODUCTION", "FORMAL_COUNTEREXAMPLE", "IMPLEMENTATION_HARNESS"]},
+    "stability_status": {"enum": ["NOT_RUN", "RUNNING", "UNSTABLE", "STABLE", "CONFIRMED"]},
+    "stability_mode": {"enum": ["DETERMINISTIC", "STOCHASTIC", "ESTIMATOR", "SIDE_CHANNEL", "FUZZING", "FORMAL"]},
+    "tool_capability_status": {"enum": ["NOT_APPLICABLE", "NOT_RUN", "INSTALLING", "BLOCKED", "AVAILABLE", "CONFIRMED"]}
+  }
+}

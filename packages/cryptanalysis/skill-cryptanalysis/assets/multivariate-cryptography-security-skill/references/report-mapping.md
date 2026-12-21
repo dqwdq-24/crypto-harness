@@ -1,0 +1,19 @@
+# Multivariate case manifest to bilingual report mapping
+
+For algorithm name `<algorithm.name>`, render `security_assessment_report_<safe-algorithm-name>-<short-hash>_zh.md` and its `_en.md` counterpart from the **same case manifest** with `scripts/render_report.py --output-dir CASE/reports`. Names retain recognizable Unicode/ASCII letters where safe and include a stable SHA-256 prefix to prevent different unsafe names colliding. The heading and Section 1 also display the assessed algorithm name; output must remain within the case and must not be hand-renamed to an unrelated scheme's report. The four chapters use the shared flat report structure: section 1 contains the basic profile, global summaries and conclusion, while sections 2–4 contain design, proof and code findings. Algorithm family, primitive, games and attacks are source-specific. Reports are DRAFT unless `validate_manifest.py --final` passes; structural machine validation is not cryptographic certification.
+
+| Section | Chinese / English | Manifest source |
+|---|---|---|
+| 1 | 算法基本信息 / Algorithm Information | `algorithm`, `parameter_sets`, `scope` |
+| 1 | 算法基本信息、问题总览、工具汇总与结论 / Algorithm information, global summaries and conclusion | v1 UOV: `field_q,v,o`; v2: `field_q,variables,equations,structure_profile`; all versions: `data_sources,priority_tracks,security_strength`, `ratings`, `scope` and bilingual `conclusion` |
+| 2 | 算法设计问题：汇总和详细记录 / Design findings: summary and detail | `findings[]` with `category: DESIGN` |
+| 3 | 形式化证明问题：汇总和详细记录 / Formal-proof findings: summary and detail | `findings[]` with `category: PROOF` |
+| 4 | 代码实现问题：汇总和详细记录 / Implementation findings: summary and detail | `findings[]` with `category: CODE` |
+
+Finding order is category DESIGN → PROOF → CODE, preserving the original order **within** each category. Empty categories still have summary/detail headings and a row marking incomplete/out of scope; FINAL with in-scope coverage says only “no finding recorded”, **never** “proven secure”. The rating table separates highest individual finding severity from the declared dimension/overall rating. Drafts retain the DRAFT banner and do not assert security.
+
+Each detailed `DESIGN-*`, `PROOF-*` or `CODE-*` record must display its ID, bilingual title/description, source anchor, severity, available impact and remediation, reproduction scope, **full executable source**, entry file, command, expected/actual bilingual results, logs, stability repetition counts and per-run records; High/Severe records additionally display the independent checker and its runs. Missing optional information is displayed as unrecorded (`—`), **not invented**. Full source for a formal counterexample and implementation harness is just as important as design reproductions.
+
+### Optional enriched presentation fields
+
+The strict v1 UOV and v2 multivariate FINAL gates in `manifest-contract.md` remain unchanged. For a richer lattice-style presentation, a finding **may** supply bilingual `{zh,en}` values for `problem_type`, `detection_result`, `security_impact`, `fix_recommendation`, `security_property` (proof), and `affects_original_conclusion` (proof); `attack_objective` may name a track (signature `KEY_FORGERY`/`SIGNATURE_FORGERY`, KEM/PKE `KEY_RECOVERY`/`KEM_CHALLENGE`/`PKE_CHALLENGE`, or `SECURITY_STRENGTH`). Additional optional fields are `location:{file,function,start_line,end_line}` and `code_snippet` (code), `attack_complexity:{classical_time,classical_space,quantum_time,quantum_space}`, `tools:[{name,version,type,target,command,result,evidence_files}]`, `reproduction.working_directory`, `reproduction.prerequisites`, and bilingual `limitations`. A tool listed only as installed is **not** an executed attack tool. If a text field is not evidenced, omit it so the report shows `—`; do not upgrade a missing cost or proof result by filling presentation fields.

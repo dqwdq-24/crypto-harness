@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for crypto-auth.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/crypto-auth.md
+/crypto-authentication-and-platform-credentials:
+  en: 550d400a3ef51be7
+  zh: 3442136dd997633b
+/crypto-authentication-and-platform-credentials/table-of-contents:
+  en: 2ce3f56112c675e5
+  zh: 6473ccac3a0252ab
+/crypto-authentication-and-platform-credentials/architecture:
+  en: d41a9ebc8cc2e208
+  zh: 81abae9abb20d638
+/crypto-authentication-and-platform-credentials/modes:
+  en: 89957cf0760bbe7e
+  zh: ee98f17f33b71eda
+/crypto-authentication-and-platform-credentials/browser-session-and-routes:
+  en: 384578ce16c8fc13
+  zh: 561fb4cc8f0b5f30
+/crypto-authentication-and-platform-credentials/adapter-interface:
+  en: c390856f67a74339
+  zh: ad671fed8dabd838
+/crypto-authentication-and-platform-credentials/credential-lifecycle:
+  en: e95bfa4a91a9d35c
+  zh: 95f667d7fb3e7d57
+/crypto-authentication-and-platform-credentials/model-provider:
+  en: ba71ec3a8314fb5c
+  zh: 1a164e3b605e30ab
+/crypto-authentication-and-platform-credentials/security-rules:
+  en: bee13a1b7e1ef7fe
+  zh: b5754515869c0218
+/crypto-authentication-and-platform-credentials/configuration:
+  en: 091e237118ca67d1
+  zh: d513f5399f9e3916
+/crypto-authentication-and-platform-credentials/external-integration-checklist:
+  en: c97ad0e7c969f277
+  zh: 91f581f1930a6f34
+/crypto-authentication-and-platform-credentials/known-limitations:
+  en: 2d24c8c778436510
+  zh: 7d27640147222b4c
+/crypto-authentication-and-platform-credentials/cordis-api/ctx-cryptoauth-cryptoauth:
+  en: 67ce200d49f5caaa
+  zh: 67ce200d49f5caaa
+/crypto-authentication-and-platform-credentials/dev-note:
+  en: a69abbd6f7f1357a
+  zh: 0d2be01ccd857b4f

@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/auth/crypto-auth/README.md
+/:
+  en: ac5a0a65ee16567e
+  zh: 42db670a3bf166b9
+/deepseek-ai-dsh-crypto-auth:
+  en: 007992430d5ac24c
+  zh: 883f58d2812c07d2
+/deepseek-ai-dsh-crypto-auth/summary:
+  en: 7e847d124df1e6c8
+  zh: 989cb646d205c2b7
+/deepseek-ai-dsh-crypto-auth/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 3a2f21ff0dc3420d
+/deepseek-ai-dsh-crypto-auth/use-this-package:
+  en: 7c928fa19c8e761b
+  zh: b148586d7bf3e631
+/deepseek-ai-dsh-crypto-auth/use-this-package/when-to-choose-it:
+  en: 81d6d069f03161cf
+  zh: c316423955fb85eb
+/deepseek-ai-dsh-crypto-auth/use-this-package/minimal-configuration:
+  en: b43cc226f6537477
+  zh: f89b465385bc3a3d
+/deepseek-ai-dsh-crypto-auth/understand-the-implementation:
+  en: d7c7ca527ef8b7ad
+  zh: 00be0aa9351f7e3e
+/deepseek-ai-dsh-crypto-auth/understand-the-implementation/source-map:
+  en: 0411ab6ac1c0c4e3
+  zh: 761dc209ac1e85fc
+/deepseek-ai-dsh-crypto-auth/further-exploration:
+  en: 2d798f3a6fcdc722
+  zh: 4b7557b8ef54b0a5
+/deepseek-ai-dsh-crypto-auth/model-experience:
+  en: d2fccb0d7ed64f21
+  zh: 74ea1f1d57690909
+/deepseek-ai-dsh-crypto-auth/model-experience/kv-cache-effect:
+  en: 22421bc818336735
+  zh: 65faf965a9e18ff1
+/deepseek-ai-dsh-crypto-auth/known-limitations-and-deferred-work:
+  en: b045a150d4f55f9a
+  zh: 78a227609ef44b07
+/deepseek-ai-dsh-crypto-auth/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

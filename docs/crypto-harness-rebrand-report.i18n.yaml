@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for crypto-harness-rebrand-report.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/crypto-harness-rebrand-report.md
+/crypto-harness-rebrand-report:
+  en: 09ada7b58bb086c0
+  zh: dc5fb2b8cc9ed6fc
+/crypto-harness-rebrand-report/scope-and-architecture:
+  en: e1b65656dd9e0ebc
+  zh: 56acb8b2bbfc1302
+/crypto-harness-rebrand-report/completed-phases:
+  en: 5682b5450b0e9849
+  zh: c21e60f8091f42d6
+/crypto-harness-rebrand-report/key-packages-commands-and-modes:
+  en: c3c9980bc456978d
+  zh: edc1a500037b1238
+/crypto-harness-rebrand-report/brand-assets-and-theme:
+  en: 8aaff019e4a1c492
+  zh: 80502c63e683c97f
+/crypto-harness-rebrand-report/verification-evidence:
+  en: 914ce6c881185c77
+  zh: 25c2cb02e9e9be89
+/crypto-harness-rebrand-report/live-web-smoke:
+  en: e5ef3e464d8dcbf4
+  zh: 1530dd4f760afb77
+/crypto-harness-rebrand-report/brand-audit:
+  en: 073363d2110797f2
+  zh: 2c3c2b707c45b583
+/crypto-harness-rebrand-report/remaining-handoffs:
+  en: 398c21e8ad66f371
+  zh: df597f0431ded640
+/crypto-harness-rebrand-report/completion-boundary:
+  en: 3097e330b06cc74d
+  zh: a9ce612badcd1b94

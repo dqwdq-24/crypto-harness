@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/auth/crypto-tenant/README.md
+/:
+  en: 855f2c13cb5b460f
+  zh: ff8f203adabcee42
+/deepseek-ai-dsh-crypto-tenant:
+  en: 64b7269501c64a3b
+  zh: b345e06b55f4ebdc
+/deepseek-ai-dsh-crypto-tenant/summary:
+  en: f87c6ae955530721
+  zh: 2eec3440aec115ea
+/deepseek-ai-dsh-crypto-tenant/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 5b6bd00fce5371c3
+/deepseek-ai-dsh-crypto-tenant/use-this-package:
+  en: 38e9ec434b5d3fc9
+  zh: f06011c42785c8e6
+/deepseek-ai-dsh-crypto-tenant/use-this-package/when-to-choose-it:
+  en: 4e6c1651b0a05fe9
+  zh: 8abbe1ae29148077
+/deepseek-ai-dsh-crypto-tenant/use-this-package/minimal-configuration:
+  en: a88350e7c6694943
+  zh: 0ec83e2ccf62a002
+/deepseek-ai-dsh-crypto-tenant/use-this-package/ownership-and-access-behavior:
+  en: 733cd96cd890dd61
+  zh: a51b33ad5ff31498
+/deepseek-ai-dsh-crypto-tenant/understand-the-implementation:
+  en: 42b15ac6321706aa
+  zh: 6eb78656420aa552
+/deepseek-ai-dsh-crypto-tenant/understand-the-implementation/design-concept:
+  en: 4b1a71be60ecbc62
+  zh: 48c6676de93d1b69
+/deepseek-ai-dsh-crypto-tenant/understand-the-implementation/source-map:
+  en: df2f01b274b508d6
+  zh: a63a8643fc1cd799
+/deepseek-ai-dsh-crypto-tenant/further-exploration:
+  en: 75d3c80489070d46
+  zh: 20be25fce17ddee5
+/deepseek-ai-dsh-crypto-tenant/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-crypto-tenant/model-experience/tenant-access-control:
+  en: 6b86651de50cd877
+  zh: aa55da8dc930774a
+/deepseek-ai-dsh-crypto-tenant/model-experience/tenant-access-control/what-the-model-sees:
+  en: 02e73523573f4848
+  zh: 96bc6deb2f5105f0
+/deepseek-ai-dsh-crypto-tenant/model-experience/tenant-access-control/token-effect:
+  en: ca3c081545d50d86
+  zh: ec306f9ddc7126e5
+/deepseek-ai-dsh-crypto-tenant/model-experience/tenant-access-control/kv-cache-effect:
+  en: a3d4761f53768655
+  zh: 3be1a9603e0ec905
+/deepseek-ai-dsh-crypto-tenant/known-limitations-and-deferred-work:
+  en: 4098a11f4bc199eb
+  zh: b1e5a55bdfb6022c
+/deepseek-ai-dsh-crypto-tenant/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

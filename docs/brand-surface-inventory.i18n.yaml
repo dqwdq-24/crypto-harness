@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for brand-surface-inventory.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/brand-surface-inventory.md
+/:
+  en: 550438e16c49daf9
+  zh: 07d75ba64d6c1fba
+/crypto-harness-brand-surface-inventory:
+  en: 3ff13ed5cec86dc6
+  zh: f7a4b24e335407be
+/crypto-harness-brand-surface-inventory/summary:
+  en: 6743f9a8ab4cd3ee
+  zh: de642c882ae89f4a
+/crypto-harness-brand-surface-inventory/table-of-contents:
+  en: 60de0fbd997407a3
+  zh: ebf7d656c3d7d646
+/crypto-harness-brand-surface-inventory/audit-scope-and-categories:
+  en: 9664b472c27228dc
+  zh: 1329b0dc70ff9f95
+/crypto-harness-brand-surface-inventory/legacy-rules-and-exemptions:
+  en: ba46eba64215f82c
+  zh: fca944034c47c6cc
+/crypto-harness-brand-surface-inventory/reviewed-residual-mentions:
+  en: 345b5ca566991e83
+  zh: 5be5ffed441a1134
+/crypto-harness-brand-surface-inventory/replacement-strategy:
+  en: 7b1e52510ced62a2
+  zh: 7ccd82e44abc386b
+/crypto-harness-brand-surface-inventory/brand-assets-and-token-landing-points:
+  en: bfae96f72a0463e6
+  zh: 0c4c668f12f73a2e
+/crypto-harness-brand-surface-inventory/operating-the-audit:
+  en: 0d44c1934daaaf46
+  zh: 84e29f47f4a02028

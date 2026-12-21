@@ -1,0 +1,73 @@
+{
+  "version": 4,
+  "echash": "r2026.07",
+  "root": { "kind": "ec", "digest": "b657800c94e50f54e833a3376c73d1a7" },
+  "trace": null,
+  "depends": {
+    "AlgTactic": {
+      "direct": false,
+      "kind": "ec",
+      "digest": "850cd748ba64fbbb969579c57fb7186d"
+    },
+    "AllCore": {
+      "direct": true,
+      "kind": "ec",
+      "digest": "530d964738d9a6b9093986916c5225d1"
+    },
+    "Core": {
+      "direct": false,
+      "kind": "ec",
+      "digest": "f5a8527ec11951b0f0ebd13970da5db0"
+    },
+    "CoreInt": {
+      "direct": false,
+      "kind": "ec",
+      "digest": "656971c528721573c2aadba8c3e474f0"
+    },
+    "CoreReal": {
+      "direct": false,
+      "kind": "ec",
+      "digest": "71a66b712b2595af8e02fada3eaa0c67"
+    },
+    "Int": {
+      "direct": false,
+      "kind": "ec",
+      "digest": "73eaa1eb8465edf5c3108065ddc22e2b"
+    },
+    "Logic": {
+      "direct": true,
+      "kind": "ec",
+      "digest": "ba53eb74e2327df08a2986c9a3835e2e"
+    },
+    "Monoid": {
+      "direct": false,
+      "kind": "eca",
+      "digest": "b94b5fd99cc42a3a5fb358ab9c0f0d32"
+    },
+    "Pervasive": {
+      "direct": true,
+      "kind": "ec",
+      "digest": "6547baf21b77e623ccd2078cc1a92306"
+    },
+    "Real": {
+      "direct": false,
+      "kind": "ec",
+      "digest": "dcd8d3246c289a44016836a6426d4e1c"
+    },
+    "Ring": {
+      "direct": false,
+      "kind": "ec",
+      "digest": "84ea67b2aa636a98ae74b4281d9afe1a"
+    },
+    "Tactics": {
+      "direct": true,
+      "kind": "ec",
+      "digest": "86b1b5cd82f32d0405a70279cdc8b67b"
+    },
+    "Xint": {
+      "direct": false,
+      "kind": "ec",
+      "digest": "f8cdbe78777b5164dc57262d577911a4"
+    }
+  }
+}

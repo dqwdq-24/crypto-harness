@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/auth/README.md
+/:
+  en: dda7e9441a6fd4df
+  zh: a063b8edb7f10c19
+/auth-crypto-authentication-and-platform-credentials:
+  en: 1a801189411d957b
+  zh: 076f0ed7a559ef24
+/auth-crypto-authentication-and-platform-credentials/summary:
+  en: f1ba56f33e2b0178
+  zh: a60996ecadb7f5a3
+/auth-crypto-authentication-and-platform-credentials/table-of-contents:
+  en: 1eb35b015a6c423f
+  zh: a8a3dceee2c9e943
+/auth-crypto-authentication-and-platform-credentials/packages:
+  en: d1218e1d75db46e2
+  zh: ca196f40ddf9cdd5
+/auth-crypto-authentication-and-platform-credentials/related-documentation:
+  en: a9c5d798067fc92a
+  zh: a8bd8fd149f3d16b
+/auth-crypto-authentication-and-platform-credentials/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

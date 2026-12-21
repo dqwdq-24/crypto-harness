@@ -1,0 +1,12 @@
+# Family routing / 族别入口与版本确认
+
+The route chosen at intake is a **hypothesis**. Confirm exact scheme name, revision/commit, primitive `SIGNATURE`, parameter set and equations against primary sources; store anchors and any discrepancies. For mixed or changed protocols, assess each version/instantiation separately. An unconfirmed route is `OTHER`/`PENDING`, not a license to inherit familiar security claims.
+
+| Intake hint | Facts that must actually be confirmed | Not inherited by label |
+|---|---|---|
+| `PICNIC_LIKE` | Exact secret/public relation (if a symmetric cipher or circuit, identify edition, plaintext/ciphertext/public constants), MPC gate computation and sharing, parties, rounds, commitment/view opening, challenge and seed derivation. | LowMC choice, three-party ZKBoo-style protocol, specific repetitions, signature size or published Picnic bounds. |
+| `SDITH_LIKE` | Exact relation (if syndrome-decoding, specify field/code, matrix sampling, witness weight and representation), MPC/arithmetic circuit, preprocessing, per-round message and challenge spaces. | A particular code estimator, ISD success law, QC structure, PKE/KEM decoding semantics or one paper's SDitH soundness bound. |
+| `MQDSS_LIKE` | Exact public polynomial relation (if multivariate), field and representation, witnessed preimage, MPC mapping, hidden views, commit/open and FS encoding. | UOV oil space, Rainbow layers, HFE trapdoor, specific MQ solver costs or standard MQDSS parameters. |
+| `OTHER` | Source-derived public relation, witness distribution, protocol transcript, completeness/soundness assumption, signature encoding and acceptance predicate before concrete claims. | Any of the three example relations, attack algorithms or quantitative formulas. |
+
+A scheme may combine primitives (hash commitments, code or MQ relations, symmetric circuits). Each component's source-backed role must be distinguished: relation solving targets a witness, breaking binding changes accepted openings, and finding an FS challenge manipulation targets the signature game. Borrow a *specialized* estimator only for the component whose instance and model match the actual relation, then combine attack paths by justified game-specific reasoning rather than a generic minimum over incomparable numbers. Document why candidate attacks are inapplicable as well as why tested attacks apply. KEM/PKE never become supported merely because an MPCitH proof can be adapted in principle; their adversary games, extraction goals and CLI schema need a new model.

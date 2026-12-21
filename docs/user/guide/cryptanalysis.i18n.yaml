@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for cryptanalysis.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/user/guide/cryptanalysis.md
+/cryptanalysis-plugins:
+  en: faa9e12ad5398a84
+  zh: d9850af2b049d977
+/cryptanalysis-plugins/summary:
+  en: 97f44b143fdbb60a
+  zh: 7f3c258b545f30d4
+/cryptanalysis-plugins/table-of-contents:
+  en: 507efdd923aced14
+  zh: 090d409eebd52d81
+/cryptanalysis-plugins/package-layout:
+  en: cb53d3f4101e5c4c
+  zh: 8fb1c005e268f630
+/cryptanalysis-plugins/packaged-skills:
+  en: 439224c698557b83
+  zh: e2aac357c66efaa1
+/cryptanalysis-plugins/use-the-pqagent-container:
+  en: 05568a1720624e39
+  zh: b26a03d69e0d3bc0
+/cryptanalysis-plugins/configure-local-tools:
+  en: cf5d8eb3d3de34c0
+  zh: 9ef8e96069fbbcda
+/cryptanalysis-plugins/permissions-isolation-and-cloud-security:
+  en: 1cd9860953e2a3d0
+  zh: adaeef25b9ba4cf0
+/cryptanalysis-plugins/enable-or-disable-the-bundle:
+  en: 822c5cbc6d7851f4
+  zh: db5eca677ed322dc
+/cryptanalysis-plugins/integration-checklist:
+  en: 2cc8765eaddb0704
+  zh: ac3f589e4330b5e6
+/cryptanalysis-plugins/further-exploration:
+  en: c05df612377dfc60
+  zh: b0dd149a5c69735a
+/cryptanalysis-plugins/dev-note:
+  en: b75c8458928b72b9
+  zh: 1732f0c841ff7855

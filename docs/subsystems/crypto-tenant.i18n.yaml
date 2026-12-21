@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for crypto-tenant.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/crypto-tenant.md
+/crypto-tenant-isolation:
+  en: cb1c34b4f3a133ba
+  zh: 9f5052ea05e0b7fd
+/crypto-tenant-isolation/table-of-contents:
+  en: 2d6bae1952d28805
+  zh: 48d211bf3082c732
+/crypto-tenant-isolation/principal-and-identity:
+  en: b5665073526b1ed2
+  zh: 5725d0bf9a97b072
+/crypto-tenant-isolation/ownership-registry:
+  en: 06ebce88ab7f4f75
+  zh: 02841884ff31f596
+/crypto-tenant-isolation/remote-access-allowlist:
+  en: eeb2811ae2635dcd
+  zh: 1dd943c39665bf0d
+/crypto-tenant-isolation/workspace-roots-and-path-containment:
+  en: c4bf1c83d25f614d
+  zh: e5c7601e0c5467db
+/crypto-tenant-isolation/session-and-workspace-ownership:
+  en: b3a8c2b724c8b7b7
+  zh: 2971259711917abb
+/crypto-tenant-isolation/per-user-model-credentials:
+  en: 145f2af3faefc38e
+  zh: 2bb37883da5cc869
+/crypto-tenant-isolation/owner-and-local-mode-compatibility:
+  en: 1c296ac0ce7be2fe
+  zh: f0664c02acc6dd6c
+/crypto-tenant-isolation/known-limitations:
+  en: 0145f8e1aa0e1cb2
+  zh: 2b8b808a85c1e0ca
+/crypto-tenant-isolation/deployment-guidance:
+  en: 41a5c06041fcae59
+  zh: 1b5d0483d179f796
+/crypto-tenant-isolation/dev-note:
+  en: 5de1d6304e00c58f
+  zh: e58fc8dda0bea8d5

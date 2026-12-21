@@ -1,0 +1,16 @@
+/* Onboarding palette and themed materials; card geometry and animation belong to the feature. */
+body {
+  --dsw-alias-onboarding-accent: var(--dsw-alias-brand-accent-readable);
+  --dsw-gradient-onboarding-violet-stops: #2a2fb6 33.102%, #8b76f6 50.954%, #c5c0ff 85.326%, #2a2fb6;
+  --dsw-gradient-onboarding-blue-stops: var(--dsw-static-brand-primary) 18.75%, var(--dsw-static-brand-light-start) 51.78%, var(--dsw-static-brand-light-end) 86.252%, var(--dsw-static-brand-primary);
+  --dsw-gradient-onboarding-cyan-stops: #0293b4 21.154%, #2dc8eb 50.954%, #aff0ff 85.326%, #0293b4;
+  --dsw-alias-onboarding-card-fill: color-mix(in srgb, var(--dsw-static-neutral-bluish-00) 80%, transparent);
+  --dsw-alias-onboarding-secondary-fill: var(--dsw-static-neutral-bluish-00);
+  --dsw-alias-onboarding-checkbox-border: color-mix(in srgb, var(--dsw-static-neutral-bluish-1000) 20%, transparent);
+}
+
+body[data-ds-dark-theme] {
+  --dsw-alias-onboarding-card-fill: color-mix(in srgb, var(--dsw-static-neutral-bluish-850) 80%, transparent);
+  --dsw-alias-onboarding-secondary-fill: rgb(72, 73, 76);
+  --dsw-alias-onboarding-checkbox-border: var(--dsw-alias-border-l2);
+}

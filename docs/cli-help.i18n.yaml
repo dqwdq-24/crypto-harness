@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for cli-help.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cli-help.md
+/:
+  en: d11ca88bdc409249
+  zh: d11ca88bdc409249
+/crypto-harness-cli-help:
+  en: dd33f933f8d83191
+  zh: 8f6f76f6034fff8d
+/crypto-harness-cli-help/contents:
+  en: 27f02482bfd33664
+  zh: 8219191f4093b24a
+/crypto-harness-cli-help/crypto-harness:
+  en: 182a765b5611022f
+  zh: 9eacf922d5e36b68
+/crypto-harness-cli-help/crypto-harness-plugin:
+  en: ee826ba1d1f87a12
+  zh: d43cb25e6fb00e6e
+/crypto-harness-cli-help/crypto-harness-acp:
+  en: f48f2e2c661fa793
+  zh: dfbcf1765a11dfe7
+/crypto-harness-cli-help/crypto-harness-cua-mcp:
+  en: 95c776ccf009475d
+  zh: f64b8aab887829b6
+/crypto-harness-cli-help/crypto-harness-headless:
+  en: 33c0a3ffc08c8a71
+  zh: e9bf31b7ba05d5c5
+/crypto-harness-cli-help/crypto-harness-sdk:
+  en: ae45613cf8cff31b
+  zh: 2e59372b0bd3bb5a
+/crypto-harness-cli-help/crypto-harness-sdk-minimal:
+  en: 83fa5e599759e8de
+  zh: 0decb5772d430c72
+/crypto-harness-cli-help/crypto-harness-sdk-preset:
+  en: 381c6e5dfccc3f73
+  zh: b33dbedb45423657
+/crypto-harness-cli-help/crypto-harness-web:
+  en: 8f12b02de09cc9b1
+  zh: 59bb38d9903411b3

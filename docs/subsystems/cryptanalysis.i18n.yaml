@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for cryptanalysis.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/cryptanalysis.md
+/cryptanalysis-capability-plugins:
+  en: 73015d0e6fb26649
+  zh: 2eba367a0f17b866
+/cryptanalysis-capability-plugins/table-of-contents:
+  en: b562f316330f0502
+  zh: 6e4f07ee5e345bd4
+/cryptanalysis-capability-plugins/architecture:
+  en: db433273dae54663
+  zh: 3b6d433d99310988
+/cryptanalysis-capability-plugins/skill-discovery:
+  en: 6a5723d246329d25
+  zh: 8245f9b6779039bd
+/cryptanalysis-capability-plugins/local-command-tools:
+  en: 0a903cde6e60580b
+  zh: bb7496fdcd129c53
+/cryptanalysis-capability-plugins/profile-composition:
+  en: da573b6fc5eb159f
+  zh: 43aa1f9db6d76ee4
+/cryptanalysis-capability-plugins/security-and-ownership:
+  en: e863b5d1b4d813b7
+  zh: 61d8020bedd01ed3
+/cryptanalysis-capability-plugins/known-limitations:
+  en: b769fac62219f807
+  zh: ba208eeb1a03138a
+/cryptanalysis-capability-plugins/further-exploration:
+  en: 4d77e383b1694e6f
+  zh: 467873d724ef9483
+/cryptanalysis-capability-plugins/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

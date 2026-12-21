@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.3.0-rc.2/crypto-user-isolation/guide.md
+/:
+  en: bea7ce12c59e4f2c
+  zh: a4a13fce14f24a37
+/crypto-auth-browser-users-are-now-tenant-scoped:
+  en: 4f3c096ad4f68c35
+  zh: 90f85943f6e90cd1
+/crypto-auth-browser-users-are-now-tenant-scoped/change:
+  en: a5438a30a2234579
+  zh: e53f07b99b7ce7a3
+/crypto-auth-browser-users-are-now-tenant-scoped/migration:
+  en: fd2cd6088647d6d9
+  zh: 290af285bd8c14b3

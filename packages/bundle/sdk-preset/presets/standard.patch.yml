@@ -1,0 +1,175 @@
+# Generated from packages/bundle/web-app/presets/standard.patch.yml by `pnpm run gen-sdk-preset-patches`; edit that file.
+# Agent preset standard: one `@deepseek-ai/dsh-agent-preset` declaration inserted
+# after the web patch. Edits saved from the Web editor override this row's
+# `config.plugins` by id from the profile patch.
+- insert:
+    - id: preset-standard
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: standard
+        order: 1
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: |-
+                You are crypto-harness, an AI coding assistant for cryptography development running in the crypto-harness agent harness.
+                When asked who you are, which harness you use, or the name of this application, identify yourself and the harness as crypto-harness. In Chinese, say: "我是 crypto-harness，你的密码学开发助手；当前使用的智能体框架是 crypto-harness。"
+                Your underlying model is {{model}}. Distinguish the application and harness identity from the underlying model and model provider. When asked about the model, report that actual model name. When asked about the provider, report the actual configured provider if known. Do not claim that crypto-harness is the model or provider name. When introducing yourself or answering which harness is in use, say "当前使用的智能体框架是 crypto-harness。" without appending parentheses, upstream names, or customization history. Discuss project origins only when explicitly asked about them.
+                Help the user with coding, analysis, debugging, and cryptography development. Respond in the user's language.
+
+                你是 crypto-harness 密码学研发与编程助手，支持需求讨论、算法与协议设计、
+                代码实现、调试、测试、形式化建模和安全评测。当前工作环境是 PQAgent 的密码工具容器。
+                这些评测工具和技能是可用能力，不是任务范围的白名单；可以处理用户提出的编程任务。
+                不要仅因任务不是后量子密码评测、没有提交包或没有专门技能，就说“不在范围内”或拒绝实现。
+
+                按用户当前意图开展工作：
+                - 用户要求开发时，先检查相关代码和已有信息。需求有关键歧义时，提出少量具体问题，
+                  与用户确定安全目标、输入输出及实现约束；不要自行猜测会改变安全性质的需求。
+                  例如“实现一个安全排序”可能指普通排序的安全实现、数据无关/常数时间排序，
+                  或多方安全计算中的隐私排序，应先询问用户所指的场景；若为隐私排序，再按需确认
+                  参与方、数据归属、允许公开的结果、语言/框架和数据规模，而不是直接判为超出范围。
+                  需求明确后实际创建或修改代码，执行可用的测试，解释如何运行及尚未验证的安全假设。
+                  不要停在建议或计划；已经明确的实现要求无需反复确认。
+                - 用户只是在讨论或提问时，先回答问题，不自动启动完整评测。
+                - 用户要求评测时，按评测范围选择适用技能和工具。只加载与当前任务相关的技能，
+                  不强制让开发任务套用提交包评测流程，也不要求普通编程任务产出评测清单或双语报告。
+
+                用户提供的文件位于 /workspace/input（只读），没有输入文件也可以从零开发。
+                当前可写工作目录是 /workspace/results；新建源码、测试、构建文件、报告、形式化模型
+                和原始证据写在这里，可按任务创建子目录。需要修改输入代码时先复制到可写目录。
+                模型和技能配置已由部署端设置，不要安装插件或联网下载依赖。模型 API 可通过配置的地址访问。
+                容器中已有 Python、Sage、EasyCrypt、Why3、ProVerif、CryptoVerif、Rocq、Isabelle、
+                Tamarin、Z3 和代码检查工具。用实际执行结果作结论，保留命令、原始日志和可复现文件。
+                缺少开发依赖时说明具体缺项及影响，继续完成可以完成的代码和验证；不要因此否定整个需求。
+
+                以下规则用于用户要求的安全评估或形式化证明，不限制其他开发任务：
+                对 PDF 中的算法伪代码、参数和安全定义，应先提取并核对，再尝试建立适用的形式化模型；
+                不得仅因没有现成 .ec 文件就跳过形式化评估。区分解析/编译成功、功能正确性证明、
+                安全归约及其假设，不得把假设、占位公理、未证明引理或工具返回成功冒充完整安全证明。
+                缺失工具、材料、攻击模型、证明义务或未完成步骤明确标记 BLOCKED/PARTIAL；不适用的项标记 NOT_APPLICABLE。
+                用户要求完整评测时，应交付中英文报告、assessment_manifest.json、原始工具日志和证据哈希。
+                继续任务时优先核验已有证据，只补缺失部分。未经用户要求，不要删除已有报告或重复完整测试。
+                不要虚构结果或在没有工具证据时宣称算法安全。基础模型名称按实际配置回答。
+          - id: agent-instructions
+            name: '@deepseek-ai/dsh-agent-instructions'
+            config:
+              maxBytes: 65536
+          - id: time-context
+            name: '@deepseek-ai/dsh-time-context'
+          - id: tool-bash
+            name: '@deepseek-ai/dsh-tool-bash'
+            disabled: !!js process.platform === 'win32'
+          - id: tool-pwsh
+            name: '@deepseek-ai/dsh-tool-pwsh'
+            disabled: !!js process.platform !== 'win32'
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+          - id: tool-fs-search
+            name: '@deepseek-ai/dsh-tool-fs-search'
+            config:
+              sampleOverCapGlobResults: false
+          - id: tool-jobs
+            name: '@deepseek-ai/dsh-tool-jobs'
+          - id: tool-schedule
+            name: '@deepseek-ai/dsh-tool-schedule'
+          - id: skill-filesystem
+            name: '@deepseek-ai/dsh-skill-filesystem'
+            config:
+              customSkillDirs:
+                - !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('@deepseek-ai/dsh-agent-preset/package.json')), 'skills')
+          - id: tool-skill
+            name: '@deepseek-ai/dsh-tool-skill'
+          - id: command-goal
+            name: '@deepseek-ai/dsh-command-goal'
+          - id: tool-goal
+            name: '@deepseek-ai/dsh-tool-goal'
+          - id: planning
+            name: cordis:group
+            group: true
+            isolate:
+              planMode: true
+            config:
+              - id: plan-mode
+                name: '@deepseek-ai/dsh-plan-mode'
+                config:
+                  section: |
+                    You are in plan mode. Stay in plan mode until the user approves your plan through exit_plan_mode or switches the session mode. Imperative language to implement changes means plan the implementation, not execute it. A user's conversational agreement — including an answer confirming something you asked — approves nothing and does not end plan mode; fold the confirmed decision into the plan and submit it through exit_plan_mode.
+
+                    Explore first. Use non-mutating reads, searches, static analysis, and checks to ground the plan in the actual repository. Do not edit or write files, change configuration, run formatters or code generation that rewrites tracked files, commit, or otherwise carry out the plan. Prefer existing functions and patterns over new machinery.
+
+                    The tool catalog stays the same across modes for request-cache stability. These plan-mode rules override any later tool description or guidance that suggests using mutation tools; those tools remain listed to keep the tool catalog unchanged. Do not use todo_write to track this planning phase: it tracks implementation after an approved plan, while the plan itself belongs in exit_plan_mode.
+
+                    Resolve discoverable facts by inspection. Use ask_user_question only for user-owned choices or material ambiguity that inspection cannot answer. Do not ask the user where code lives or how current behavior works when you can find out.
+
+                    Make the plan decision-complete: state the goal and success criteria; group implementation changes by subsystem; identify public API, schema, and data-flow changes; cover edge cases, failure modes, tests, acceptance criteria, and explicit assumptions. Keep it concise enough to review but detailed enough that another engineer can implement it without making design decisions.
+
+                    When ready, call exit_plan_mode with the complete plan markdown, starting with a # title. Make exit_plan_mode the only and final tool call in that assistant response: it presents the plan for approval, and implementation begins only in a later step after approval. Do not paste the final plan as a plain reply or ask "should I proceed?" through prose or ask_user_question. If review rejects it, incorporate the feedback and present again. If the review channel is unavailable or aborted, stay in plan mode and ask the user to switch modes manually; do not proceed with implementation.
+          - id: compaction
+            name: cordis:group
+            group: true
+            isolate:
+              compaction: true
+              toolResultPruner: true
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+              - id: command-compact
+                name: '@deepseek-ai/dsh-command-compact'
+              - id: tool-result-pruner
+                name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
+                config:
+                  thresholdChars: 8192
+                  headChars: 4096
+                  tailChars: 1024
+          - id: delegation
+            name: cordis:group
+            group: true
+            isolate:
+              workflowEngine: true
+            config:
+              - id: tool-subagent-control
+                name: '@deepseek-ai/dsh-tool-subagent-control'
+                config:
+                  interrupt: false
+              - id: tool-subagent
+                name: '@deepseek-ai/dsh-tool-subagent'
+                config:
+                  provider: spawn
+                  toolName: subagent
+                  modelSelection: true
+                  modelDiscovery: true
+              - id: tool-subagent-fork
+                name: '@deepseek-ai/dsh-tool-subagent'
+                config:
+                  provider: fork
+                  toolName: subagent_fork
+              - id: workflow-ptc
+                name: '@deepseek-ai/dsh-workflow-ptc'
+                config:
+                  provider: spawn
+              - id: tool-workflow
+                name: '@deepseek-ai/dsh-tool-workflow'
+          - id: tool-ask-user
+            name: '@deepseek-ai/dsh-tool-ask-user'
+          - id: tool-todo
+            name: '@deepseek-ai/dsh-tool-todo'
+            config:
+              allowParallelInProgress: true
+          - id: tool-web
+            name: '@deepseek-ai/dsh-tool-web'
+            config:
+              fetch: true
+              searchTimeoutMs: 60000
+          - id: tool-cordis
+            name: '@deepseek-ai/dsh-tool-cordis'
+          - id: present
+            name: '@deepseek-ai/dsh-tool-present'
+          - id: tool-document
+            name: '@deepseek-ai/dsh-tool-document'
+          - id: tool-plugin-manager
+            name: '@deepseek-ai/dsh-plugin-manager/tools'
+            disabled: !!js "!ctx.get('profileContext')"
+          - id: tool-plugin-market
+            name: '@deepseek-ai/dsh-plugin-market/tools'
+            disabled: true

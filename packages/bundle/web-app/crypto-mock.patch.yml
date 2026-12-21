@@ -1,0 +1,24 @@
+# Explicit development overlay: replace launch-token admission with the
+# production mock session/cookie/peer flow and enable its model route.
+- id: authentication-token
+  disabled: true
+
+- id: crypto-auth
+  config:
+    mode: mock
+
+- id: llm-crypto-platform
+  disabled: false
+  config:
+    provider: crypto-platform
+    displayName: Crypto Platform
+    models:
+      - id: mock-crypto-model
+        name: Mock crypto model
+        description: Deterministic local credential-chain model
+        inputModalities: [text]
+
+- id: agent-default-model
+  config:
+    provider: crypto-platform
+    model: mock-crypto-model

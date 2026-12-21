@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for index.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/user/guide/index.md
+/crypto-harness-quickstart:
+  en: d9ca291f18d16a7f
+  zh: 6eb287e3141c5239
+/crypto-harness-quickstart/what-crypto-harness-provides:
+  en: c26f7be189cfbb32
+  zh: 81a4757d9dbf1319
+/crypto-harness-quickstart/start-the-web-ui:
+  en: 1d743f79462b4fbc
+  zh: ad0f2b0d09d716ca
+/crypto-harness-quickstart/configure-a-model:
+  en: cccdd445c7f78d77
+  zh: 0255b32c10ba0595
+/crypto-harness-quickstart/choose-a-workspace:
+  en: ac05170ae328d69c
+  zh: d7ad0a3a61508171
+/crypto-harness-quickstart/run-a-task:
+  en: e1cb5a05bf6e109d
+  zh: 8b181b0fecbc0517
+/crypto-harness-quickstart/continue:
+  en: aa68f36f80de299b
+  zh: 664e92e7df9953c4

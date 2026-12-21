@@ -1,0 +1,11 @@
+theory Smoke
+begin
+
+functions: h/1
+
+rule Start:
+  [ Fr(~x) ]
+  -->
+  [ Out(h(~x)) ]
+
+end

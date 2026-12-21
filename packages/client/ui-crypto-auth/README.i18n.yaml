@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-crypto-auth/README.md
+/:
+  en: d60047bfa79ec849
+  zh: 0d44ce0a24589d11
+/deepseek-ai-dsh-client-ui-crypto-auth:
+  en: 5fa65d2cfdbb3536
+  zh: 3af12a98cf12c37d
+/deepseek-ai-dsh-client-ui-crypto-auth/summary:
+  en: 63dd454e8a5c360b
+  zh: c201f1b48794a476
+/deepseek-ai-dsh-client-ui-crypto-auth/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 3a2f21ff0dc3420d
+/deepseek-ai-dsh-client-ui-crypto-auth/use-this-package:
+  en: c2fd7b23e9ff5601
+  zh: 25fccfa10b4dcb49
+/deepseek-ai-dsh-client-ui-crypto-auth/use-this-package/when-to-choose-it:
+  en: 7eed8ddb184f40b8
+  zh: 62bcaedd3fbb3b4b
+/deepseek-ai-dsh-client-ui-crypto-auth/use-this-package/minimal-configuration:
+  en: f498b4fa124e4d7a
+  zh: 2d1aa6fdd60c6ab1
+/deepseek-ai-dsh-client-ui-crypto-auth/understand-the-implementation:
+  en: 892fed2781af2d7b
+  zh: 59de57b953c8abbd
+/deepseek-ai-dsh-client-ui-crypto-auth/understand-the-implementation/source-map:
+  en: dd7d07b493b10a56
+  zh: a7eae069224cb163
+/deepseek-ai-dsh-client-ui-crypto-auth/further-exploration:
+  en: 7d679a6434e87995
+  zh: 9736cb2286e5b3de
+/deepseek-ai-dsh-client-ui-crypto-auth/model-experience:
+  en: 151f799cfc0dc274
+  zh: c6702c8f88877f10
+/deepseek-ai-dsh-client-ui-crypto-auth/model-experience/kv-cache-effect:
+  en: 857de3696e545614
+  zh: ffefd1aa211d57d6
+/deepseek-ai-dsh-client-ui-crypto-auth/known-limitations-and-deferred-work:
+  en: b1da334188b098b4
+  zh: 712b41c966757c8f
+/deepseek-ai-dsh-client-ui-crypto-auth/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

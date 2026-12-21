@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/cryptanalysis/bundle-cryptanalysis/README.md
+/:
+  en: 5a66ed5423168951
+  zh: 4ab6785213c593e2
+/deepseek-ai-dsh-bundle-cryptanalysis:
+  en: 223ab3063d4196a2
+  zh: cf51e1e3a277ef71
+/deepseek-ai-dsh-bundle-cryptanalysis/summary:
+  en: 1c4c9b5425308c36
+  zh: a9d3abb2999460c1
+/deepseek-ai-dsh-bundle-cryptanalysis/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 9ae9a7a02ff074b4
+/deepseek-ai-dsh-bundle-cryptanalysis/use-this-package:
+  en: 9633af1bba672539
+  zh: 5ea59a6b595bd9a2
+/deepseek-ai-dsh-bundle-cryptanalysis/understand-the-implementation:
+  en: ba1d4d5b959c7a4c
+  zh: 2881b21b73a93038
+/deepseek-ai-dsh-bundle-cryptanalysis/further-exploration:
+  en: ac3bd5d9f52b499a
+  zh: d0a69917e386a06a
+/deepseek-ai-dsh-bundle-cryptanalysis/model-experience:
+  en: 562a70630cefeecf
+  zh: 7c3e87d7e61a7772
+/deepseek-ai-dsh-bundle-cryptanalysis/model-experience/kv-cache-effect:
+  en: f2303cd58eb196fd
+  zh: c98a978b4095fab3
+/deepseek-ai-dsh-bundle-cryptanalysis/known-limitations-and-deferred-work:
+  en: 62c133f5039dafc7
+  zh: 06cdfc30bf5c55ec
+/deepseek-ai-dsh-bundle-cryptanalysis/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

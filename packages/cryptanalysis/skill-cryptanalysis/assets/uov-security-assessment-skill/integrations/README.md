@@ -1,0 +1,10 @@
+# Project-local host usage
+
+Load the exact root `SKILL.md` together with its relative `references/` and `scripts/`; neither a UI prompt nor product metadata may alter the final validation rules. This package remains self-contained for strict UOV schema-v1 SIGNATURE assessments and emits `security_assessment_report_<safe-name>-<short-hash>_{zh,en}.md` from source-backed `algorithm.name`; it does not require the multivariate umbrella package at runtime. Route source-backed non-UOV multivariate signatures/KEM/PKE to `multivariate-cryptography-security-skill` with its appropriate family/primitive profile, not to UOV's `q,v,o` assumptions or attack families. If available, the umbrella renderer can render the same UOV v1 manifest with the same naming convention without changing the v1 validation gates; see `references/report-mapping.md`. Existing legacy generic report files remain historical artifacts; do not invent an algorithm/source package solely to generate a named report.
+
+- **Generic shell-capable agent / DeepSeek Harness:** point the agent to this project-local `SKILL.md`; set `SKILL_ROOT` to its containing directory and run from the active project. This package is not automatically inserted into a user-global skill registry by its creation here.
+- **Codex:** run `python3 scripts/install_product.py --project-root PROJECT --product codex` to copy the unmodified package under `<project>/.codex/skills/uov-security-assessment-skill/`; then ask the host to load its `SKILL.md`.
+- **OpenCode:** run `python3 scripts/install_product.py --project-root PROJECT --product opencode` to install under `<project>/.opencode/skills/uov-security-assessment-skill/`; then ask the host to load its `SKILL.md`.
+- **DeepSeek model:** use any shell-capable host loading this exact local package; provider-only API without filesystem execution is analysis-only/PENDING.
+
+Never write API keys into the skill or evidence. A global installation needs explicit permission and is deliberately not performed by this package. Only `validate_manifest.py --final` can certify that the machine-checkable evidence gates are met.
